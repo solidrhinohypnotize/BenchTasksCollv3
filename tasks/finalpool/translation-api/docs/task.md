@@ -1,0 +1,3 @@
+# Task: translation-api
+
+This task is implemented and included in the final pool.
